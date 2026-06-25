@@ -1,15 +1,174 @@
-# [GitHub Résumé](https://resume.github.io/)
+# 姓名
 
-**A service that creates a résumé based on your GitHub repos/activity.**
+资深前端开发工程师｜AI 应用前端 / Agent 工程化 / 金融平台方向
 
-GitHub Résumé is **opt-in**. To make your resume visible, just **star** [this project](https://github.com/resume/resume.github.com). To view your résumé, go to `https://resume.github.io/?yourusername` or follow the instructions on the [home page](https://resume.github.io/).
+- 工作年限：11年前端开发经验
+- 求职方向：AI应用前端 / Agent工程化 / 高级前端 / 前端架构 / 金融平台前端
+- 核心标签：Vue2 / Vue3 / TypeScript / AI应用前端 / Agent工程化 / 金融投研平台 / 配置化平台 / 数据可视化 / 工程化体系
 
-Great for all the tech-savy bosses who want to have a **quick view** of person's git/github activity, _before the interview_.
+---
 
-### Development
+# 个人简介
 
-To run the app in development mode:
+11年前端开发经验，长期深耕金融投研、数据分析与中后台平台建设，具备复杂业务系统、配置化平台、数据可视化与工程化体系落地能力。近一年重点参与 AI 应用前端与 Agent 工程化方向建设，主导或深度参与 AI 协作平台与金融 AI 对话产品落地，覆盖 Skill Engineering、多 Agent 协作链路、Prompt 工程体系、规则体系治理，以及 SSE 流式对话、多模型切换、引用溯源等 AI 应用前端能力建设。
 
-    $ rackup config.ru
+具备将传统前端工程化能力（组件体系、状态管理、复杂交互、平台治理）迁移至 AI Agent 体系的实践经验，能够同时承担复杂前端平台建设与 AI 应用产品化落地。
 
-(You must have Ruby and the rack gem installed.)
+---
+
+# 核心技能
+
+## 前端技术栈
+
+- **框架 / 语言**：Vue2、Vue3、JavaScript、TypeScript、Vue Router、Vuex、Pinia
+- **构建 / 工程化**：Vite、Vue CLI、Webpack、ESLint、Prettier、Husky、Commitlint
+- **UI / 可视化**：ECharts、AG Grid、vxe-table、GoJS、Ant Design Vue、Vant、lulu-ui
+- **通信 / 交互**：Axios、SSE、iframe、postMessage、异步轮询、单例模式、MVC分层、provide/inject
+- **部署 / 运维**：Docker、Nginx、K8s、Jenkins、CI/CD
+- **其他能力**：主题系统、权限系统、动态路由、PDF导出、复杂表格图表、低代码配置化平台
+
+## AI / 工程化相关能力
+
+- AI 应用前端：SSE 流式对话、多模型切换、引用溯源、NL2SQL 对话前端集成
+- Agent 工程化：Skill Engineering、Prompt Engineering、多 Agent 协作链路设计
+- 文档与规则体系：YAML front-matter 契约、规则文件体系、文档追溯链路、质量自检 checklist
+- AI 提效落地：项目规则、知识库/RAG 思路、AI 代码生成/文档生成流程治理
+
+---
+
+# 工作经历
+
+## 深德科（外包驻场易方达）
+
+**前端开发工程师 / AI 应用前端方向**
+
+> 负责基金投研、宏观研究、指数分析等金融业务前端平台建设，并参与团队 AI 协作空间与金融 AI 对话产品落地。
+
+---
+
+# 项目经历
+
+## 1. 团队 AI 协作空间平台（Ai-workspace）
+
+**项目定位：AI 工程化 / Agent 协作平台**  
+**项目简介：** 面向基金投研系统的 AI 驱动文档协作平台，覆盖风险管理、基金研究、宏观研究等业务线，打通 PM → Dev → Test 研发全流程。平台内沉淀 14 个 AI Skill，将原本分散、不可复用的 AI 使用方式工程化为可复用、可追溯、可自检的协作体系。  
+**技术栈：** Prompt Engineering / Skill Engineering / YAML / Trae / 飞书 MCP / 文档工程化体系
+
+### 主要职责与成果
+
+1. 将团队研发规范抽象为 **14 个 AI Skill 的四层结构**：触发条件（description）+ 工作流（SKILL.md）+ 参考资料库（references）+ 质量自检清单（checklist），把 PRD、需求澄清、详细设计、测试用例生成等流程沉淀为可复用的 Agent 能力单元。
+2. 设计并落地 **多 Agent 协作链路**，通过 YAML front-matter 关联字段（`related_prd / related_design / related_test`）建立跨文档数据传递契约，打通 PRD → 详设 → 测试用例的协作流程，文档关联追溯效率提升约 **60%**。
+3. 建立 **“模板 + 参考资料 + 自检”三层 Prompt 工程体系**，引入 brainstorming 技能在 PRD 生成前进行苏格拉底式需求澄清，识别模糊点与冲突点，推动文档返工率降低约 **30%**。
+4. 制定 **5 类规则文件**（common / pm / dev / test / workflow），沉淀技能索引、文档模板、工作流约束和内容规范，并设计自然语言关键词触发的技能路由决策树，降低团队使用门槛，技能学习时间减少约 **50%**。
+5. 结合前端背景主导 **LuluUI 原型生成 Skill** 建设，将公司设计规范结构化为 **50+ 组件 Demo 库**，要求 AI 按规范生成离线 HTML 原型，并配套审查 Skill 形成“生成 + 审核”闭环。
+6. 支撑“司南资配因子化蒙卡改造”等项目全链路文档协作，覆盖 PRD、详设、接口文档、测试案例及飞书云文档同步，服务风险管理、基金研究、宏观研究等业务线研发提效。
+
+### 项目亮点
+
+- 从“野生用 AI”走向“工程化协作体系”
+- Skill 工程化 + 多 Agent 协作链路 + 规则体系治理
+- 前端工程化思维迁移到 AI Agent 体系建设
+
+---
+
+## 2. 指数产品数字人 AI 对话前端
+
+**项目定位：AI 应用前端 / 对话产品前端**  
+**项目简介：** 面向金融指数领域的 AI 智能问答前端应用，支持用户通过自然语言查询指数行情、编制规则、营销亮点等信息，提供 SSE 流式对话、多模型切换、引用溯源等能力。  
+**技术栈：** Vue3、TypeScript、Vite、lulu-ui-ai、Vant、Vue Router、SSE、Docker、Nginx
+
+### 主要职责与成果
+
+1. 基于 `@efunds/lulu-ui-ai` 深度定制 AI 对话能力，实现 **SSE 流式响应、意图识别、NL2SQL 数据查询**，支持 EFundGPT-dsv3 / air / pro / max 多模型动态切换。
+2. 设计并实现 **引用溯源机制**，兼容 `cite:N` 与 `<|>X,Y,Z<|>` 两类引用格式解析，通过模块级 `ref` 单例实现回答内容与参考来源面板的跨组件状态共享及双向联动高亮。
+3. 对历史会话模块进行 **MVC 三层架构重构**（control / views / api），实现下拉刷新、无限滚动分页、防抖搜索、会话重命名/删除、按日期分组展示，提升模块可维护性与交互体验。
+4. 基于单例模式封装 **异步任务管理器**，通过轮询未读任务驱动会话列表红点提示与跨会话已读状态清理，完善消息任务状态流转。
+5. 解决应用在 **浏览器 / 工作台 / CefSharp / 聚合端 / iframe** 等多环境嵌入下的认证适配问题，通过 `postMessage + 单例 Promise 缓存` 实现跨域 Token 获取与统一认证注入。
+6. 搭建 **100+ CSS 变量亮/暗主题系统**，支持快捷问题拖拽排序、编辑与删除，并完成 Docker + Nginx 容器化部署与后端 AIGC 服务联调。
+
+### 项目亮点
+
+- AI 对话产品真实落地，非 Demo 型项目
+- SSE 流式对话、多模型切换、引用溯源、多环境认证适配
+- 具备 AI 产品前端架构与复杂状态设计能力
+
+---
+
+## 3. 基金研究系统（ims-qr-fund-ui）
+
+**项目定位：复杂金融投研平台 / 配置化架构核心项目**  
+**项目简介：** 面向基金公司的投研一体化前端系统，覆盖基金筛选、深度分析、评级、归因、报告生成等投研全流程，支持模板化报告配置与 PDF 导出。  
+**技术栈：** Vue2、JavaScript、Vuex、Vue CLI、ECharts、ag-grid、vxe-table、Ant Design Vue、Less、Jest、Docker、K8s
+
+### 主要职责与成果
+
+1. 负责基金研究、备选库、资产配置等核心模块开发，实现基金 / 基金经理 / 基金公司多维筛选与收益、风险、归因、持仓、风格等深度分析能力。
+2. 设计并实现 **模板 / 卡片 / 组件三层配置化架构**：支持 12 类组件通过 `widgetCode` 动态映射渲染、4 类筛选条件按触发来源合并参数，基于 `vue-grid-layout` 实现 48 列报告拖拽布局。
+3. 实现 **双 PDF 导出方案**：主流程采用 Puppeteer 无头浏览器导出，降级方案采用 `html2canvas + jsPDF`，解决 iframe 定制卡片、ECharts/表格转图、postMessage 通信与数据回填等复杂场景。
+4. 基于 `diyCard mixin` 搭建 **定制化卡片体系**，沉淀基金经理观点、Barra 归因、债券基金归因、组合切片分析、市场监控等 **13+ 定制卡片**。
+5. 完成 CI/CD 流水线、Docker 镜像、K8s 部署与主题系统建设，覆盖分支触发、镜像制品、滚动更新、健康检查、亮暗主题与埋点接入等工程化能力。
+6. 结合项目复杂场景，制定 AI 提效适配方案，围绕定制化卡片、Puppeteer 导出与配置化架构规划知识库、项目规则与 Prompt 模板。
+
+### 项目亮点
+
+- 模板/卡片/组件三层配置化架构
+- 双 PDF 导出方案 + 13+ 定制化卡片体系
+- 金融复杂投研业务 + 完整工程化链路
+
+---
+
+## 4. 宏观研究系统前端（ims-qr-macro-ui）
+
+**项目定位：复杂工作流平台 / 可视化编排 / 研报协作平台**  
+**项目简介：** 面向机构投资者的宏观研究平台前端，为投研人员提供指标构建、组件构建、数据看板、资产配置、研报制作一站式工作流，支持 WS 桌面端与浏览器双环境运行。  
+**技术栈：** Vue3、TypeScript、Pinia、Vue Router、Ant Design Vue、AG Grid Enterprise、ECharts、GoJS、Axios、Webpack 5
+
+### 主要职责与成果
+
+1. 负责指标构建、组件构建、数据看板、资产配置、研报中心、系统管理等核心模块开发，对接多个后端微服务。
+2. 基于 **GoJS** 实现可视化拖拽画布，支持数据/方法/指标节点拖入、端口连线、自动布局，并通过连线事件驱动币种、单位、频率、维度等元数据沿链路递归传递与校验。
+3. 基于 **iframe + postMessage** 设计研报制作模块，打通宿主系统与 PPT 编辑器双向通信，实现图表/表格/指标插入与批量更新；通过工厂函数生成独立 Pinia store + `currentPPTCode` 双重隔离多 Tab 状态，避免消息串台。
+4. 基于 `vue3-grid-layout` 实现可拖拽网格布局的数据看板，支持组件拖拽、缩放、堆叠、删除重排及全局参数/组件参数配置。
+5. 设计 5 步向导式资产配置流程，完成步骤状态机、异步轮询、模拟回测、另存刷新等复杂交互，并封装统一 API 调用层，支持请求防抖、全局 loading、401 登出和异步任务轮询。
+6. 支持动态路由、按钮级权限、多标签缓存、双主题、国密加密传输与 CefSharp 桌面端嵌入适配。
+
+### 项目亮点
+
+- GoJS 可视化编排 + 研报 iframe 协作 + 多 Tab 状态隔离
+- 复杂工作流平台与投研场景深度结合
+- Vue3 + TS + Pinia 的大型业务平台实践
+
+---
+
+## 5. 指数与产品投资数据分析系统前端（ims-qr-ida-ui）
+
+**项目定位：金融数据分析平台 / 补充项目**  
+**项目简介：** 面向机构投资研究场景的金融数据分析平台，提供指数分析、产品分析、数据驾驶舱大屏、指令下达与风控等核心能力。  
+**技术栈：** Vue2、JavaScript、Vuex、Vue Router、Vue CLI、ECharts、vxe-table、lulu-ui、Ant Design Vue、Less
+
+### 主要职责与成果
+
+1. 负责指数分析、产品分析、数据驾驶舱等多个核心模块开发，覆盖指数概览、成分股调整、ETF 归因、资金流向、市场热度等场景。
+2. 参与构建 **通用组件体系 + 业务公共组件体系**，支持配置驱动、动态渲染及普通版/大屏版双模式，沉淀跨项目复用能力。
+3. 实现指令下达、风控试算、参数设置等复杂业务流程，并落地 ESLint / Prettier / Husky / Commitlint、Jenkins CI/CD、Docker 镜像构建等工程化能力。
+4. 在项目内搭建 AI 规则与 Skill 体系，规划知识库、Trae 配置与 AI 代码评审等提效方案。
+
+---
+
+# 项目总结 / 个人优势
+
+1. **复杂金融平台经验完整**：长期从事基金研究、宏观研究、指数分析、资产配置、研报生成等金融投研系统建设。
+2. **AI 应用前端能力真实落地**：做过 AI 对话产品前端、SSE 流式响应、多模型切换、引用溯源、NL2SQL 场景集成。
+3. **Agent 工程化能力具备差异化**：参与团队 AI 协作平台建设，具备 Skill 体系、Prompt 工程、多 Agent 协作链路与规则治理经验。
+4. **前端工程化与平台能力扎实**：配置化平台、可视化编排、复杂表格图表、PDF 导出、主题系统、权限体系、CI/CD、Docker/K8s 都有实际项目经验。
+5. **适合岗位方向**：AI 应用前端、Agent 工程化前端、高级前端、金融平台前端、前端架构方向。
+
+---
+
+# 求职方向
+
+- AI 应用前端开发工程师
+- Agent / Skill 工程化前端工程师
+- 高级前端开发工程师
+- 前端架构 / 平台前端工程师
+- 金融中后台 / 数据平台前端工程师
