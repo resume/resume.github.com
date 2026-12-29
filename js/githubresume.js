@@ -75,22 +75,11 @@ var github_user_repos = function(username, callback, page_number, prev_data) {
     });
 }
 
-var github_user_issues = function(username, callback, page_number, prev_data) {
-    var page = (page_number ? page_number : 1),
-        url = 'https://api.github.com/search/issues?q=type:pr+is:merged+author:' + username + '&per_page=100&callback=?'
-        data = (prev_data ? prev_data : []);
+var github_user_issues = function(username, callback) {
+    var url = 'https://api.github.com/search/issues?q=type:pr+is:merged+author:' + encodeURIComponent(username) + '&per_page=100&callback=?';
 
-    if (page_number > 1) {
-        url += '&page=' + page_number;
-    }
-
-    $.getJSON(url, function(repos) {
-        data = data.concat(repos.data.items);
-        if (repos.data.total_count == 100) {
-            github_user_issues(username, callback, page + 1, data);
-        } else {
-            callback(data);
-        }
+    $.getJSON(url, function(response) {
+        callback(response.data.items, response.data.total_count);
     });
 }
 
@@ -455,7 +444,7 @@ var run = function() {
         });
     });
 
-    github_user_issues(username, function(data) {
+    github_user_issues(username, function(data, totalCount) {
         var sorted = [],
             repos = {};
 
@@ -483,17 +472,21 @@ var run = function() {
             success: function(response) {
                 if (sorted.length > 0) {
                     $('#contrib-jobs').html('');
-                    var view, template, html, repoUrl, repoName, commitsUrl;
+                    if (data.length < totalCount) {
+                        $('#contrib-jobs').append('<p>Showing the first ' + data.length + ' merged pull requests.</p>');
+                    }
+                    var view, template, html, repoUrl, repoName, pullsUrl;
                     $.each(sorted, function(index, repo) {
                         repoUrl = repo.repo.replace(/https:\/\/api\.github\.com\/repos/, 'https://github.com');
                         repoName = repo.repo.replace(/https:\/\/api\.github\.com\/repos\//, '');
-                        commitsUrl = repoUrl + '/commits?author=' + username;
+                        pullsUrl = repoUrl + '/pulls?q=is:pr+is:merged+author:' + encodeURIComponent(username);
                         view = {
                             count: repo.popularity,
                             username: username,
                             repoUrl: repoUrl,
                             repoName: repoName,
-                            commitsUrl: commitsUrl
+                            plural: repo.popularity !== 1,
+                            pullsUrl: pullsUrl
                         };
 
                         template = response;
